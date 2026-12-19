@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Pulse PC Monitor privacy | Quiet Signal</title>
+<style>
+:root{color-scheme:light dark;--bg:#f5f7fb;--text:#172035;--soft:#435473;--link:#a3310d;--line:#d3dcea}
+@media(prefers-color-scheme:dark){:root{--bg:#0d111b;--text:#f3f6fa;--soft:#b8c5d9;--link:#ff9876;--line:#354257}}
+body{margin:auto;max-width:47rem;padding:clamp(1.2rem,5vw,4rem);background:var(--bg);color:var(--text);font:1.08rem/1.6 system-ui,sans-serif}
+header,footer{color:var(--soft);border-bottom:1px solid var(--line);padding-bottom:1.2rem}
+.brand{display:flex;align-items:center;gap:.62rem;font-weight:650}
+h1,h2{color:var(--text);line-height:1.25;letter-spacing:-.018em}
+h1{font-size:clamp(2rem,6vw,3rem);margin:1.6rem 0 .45rem}
+h2{font-size:1.45rem;margin-top:2rem}
+li+li{margin-top:.55rem}
+a{color:var(--link);text-underline-offset:.16em}
+footer{margin-top:2.3rem;padding-top:1.2rem;border-top:1px solid var(--line);border-bottom:0}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 17v7m7-13v19m7-25v30m7-23v16m7-11v6" transform="skewX(-13) translate(5)" stroke="#ed561c" stroke-width="5" stroke-linecap="round"/></svg>Pulse · Microsoft Store edition</div>
+<h1>Privacy in Pulse PC Monitor</h1>
+Quiet Signal · Version 1.16.0 · 19 December 2026
+</header>
+<main>
+<p>Pulse helps you investigate slowdowns on a Windows PC. Your readings, game summaries, notes and reports stay on your PC unless you choose to share them. The Store edition has no Pulse sign-in, advertising, developer analytics or cloud chat.</p>
+<h2>What Pulse reads and why</h2>
+<ul>
+<li><strong>Performance and system health.</strong> Pulse samples CPU, GPU, memory, drive and optional Ethernet readings. Device details, Windows security status, driver information and recent system events help diagnose problems.</li>
+<li><strong>Activity and games.</strong> Pulse uses foreground application information to recognise games and adjust activity modes. It can inspect local installation records, launcher libraries, game folders, artwork and file metadata. You can add folders, select supported configuration files to read, or record frame rates in compatible games. Pulse uses these details for local suggestions and session summaries.</li>
+<li><strong>Storage and updates.</strong> Scans can show file names, paths, sizes, installed software and version information. You control scheduled storage scans in Automation.</li>
+<li><strong>Your choices.</strong> Pulse stores preferences, notes, saved fixes, game goals and any reports you create. Avoid putting passwords or private information into notes. Windows notifications can display alerts and game titles.</li>
+</ul>
+<h2>When Pulse connects to other services</h2>
+<p>Network checks start off. The public services below can see your IP address and request times. Pulse does not send them your monitoring logs, saved notes or reports.</p>
+<ul>
+<li><strong>Ethernet checks.</strong> When enabled on a direct wired connection, Pulse checks the router, Cloudflare (1.1.1.1) and Google (8.8.8.8) about every five seconds. If both public pings fail, it may request a connectivity check from Google over HTTPS and Microsoft over HTTP.</li>
+<li><strong>Download speed.</strong> A manual check requests a 10 MiB sample from OVHcloud and identifies the Pulse version. Hourly checks require a separate choice, can retry after a low reading and can use metered data. To schedule them, Pulse asks Windows how long it has been since the last input. It does not record what you type. Disabling network checks also disables hourly samples. A request already in progress may finish.</li>
+<li><strong>Software and drivers.</strong> Manual checks use the WinGet community catalogue and Windows Update. These Windows components can process device, software and version information under their own settings. Microsoft Store handles the app download, account and updates independently of the network switches in Pulse.</li>
+</ul>
+<p>See the privacy information from <a href="https://www.microsoft.com/privacy/privacystatement">Microsoft</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>, <a href="https://policies.google.com/privacy">Google</a> and <a href="https://www.ovhcloud.com/en-gb/terms-and-conditions/privacy-policy/">OVHcloud</a> for their handling of requests.</p>
+<h2>Storage and removal</h2>
+<p>The app uses the current Windows user's local package folder. Windows account encryption protects saved notes, saved fixes, learning summaries and custom game folder paths. Ordinary logs and exported reports can be readable text or CSV files. Review them before sharing. Copying a summary places it on your Windows clipboard, where your clipboard history and sync settings apply.</p>
+<p>Pulse normally keeps seven days of samples and 30 days of network event and speed logs. The latest speed result and a baseline can remain until replaced or removed. Saving a PC check clears checks older than 14 days.</p>
+<p>Pulse keeps the latest 20 game sessions, 20 automatic issue reports, 200 activity entries and 200 automation entries. Optional learning keeps up to 120 summaries for 30 days. Cleanup runs while the app is in use. If you time an activity, Pulse saves the category and start and end times in a separate file called <code>sessions.csv</code>. This file, manual reports, preferences and saved notes can stay until you remove them.</p>
+<ul>
+<li>Use <strong>Settings → Monitoring</strong> for game detection, automatic modes, alerts and network checks. Use <strong>Gaming → Learning</strong> to manage learning and <strong>Assistant</strong> to review or forget notes and fixes.</li>
+<li>Use <strong>Settings → Data &amp; tools</strong> to open the log folders. Quit from the tray to stop monitoring before deleting files. Closing the dashboard can leave monitoring active.</li>
+<li>To clear this edition's local profile, quit Pulse and reset or uninstall it in Windows Settings. Save any reports you want to keep first. Copies you placed elsewhere and the separate desktop edition have their own storage.</li>
+</ul>
+<h2>Contact</h2>
+<p>For privacy questions or help with your data, visit <a href="https://suntdinmd.github.io/pulse-pc-monitor/support.html">Quiet Signal support</a>. GitHub issues are public. Please leave out personal information, logs, reports and screenshots.</p>
+<p>GitHub hosts this site and records visitors’ IP addresses for security. If you post an issue, your GitHub username and the text you submit are public. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+</main>
+<footer>This notice covers Pulse PC Monitor, the Microsoft Store edition of Pulse for Windows.</footer>
+</body>
+</html>
