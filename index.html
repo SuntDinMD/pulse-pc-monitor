@@ -23,7 +23,7 @@ footer{margin-top:2.3rem;padding-top:1.2rem;border-top:1px solid var(--line);bor
 <header>
 <div class="brand"><svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 17v7m7-13v19m7-25v30m7-23v16m7-11v6" transform="skewX(-13) translate(5)" stroke="#ed561c" stroke-width="5" stroke-linecap="round"/></svg>Pulse · Microsoft Store edition</div>
 <h1>Privacy in Pulse PC Monitor</h1>
-Quiet Signal · Version 1.16.0 · 19 December 2026
+Quiet Signal · Versions 1.16.0 and 1.16.1 · 26 December 2026
 </header>
 <main>
 <p>Pulse helps you investigate slowdowns on a Windows PC. Your readings, game summaries, notes and reports stay on your PC unless you choose to share them. The Store edition has no Pulse sign-in, advertising, developer analytics or cloud chat.</p>
@@ -31,7 +31,10 @@ Quiet Signal · Version 1.16.0 · 19 December 2026
 <ul>
 <li><strong>Performance and system health.</strong> Pulse samples CPU, GPU, memory, drive and optional Ethernet readings. Device details, Windows security status, driver information and recent system events help diagnose problems.</li>
 <li><strong>Activity and games.</strong> Pulse uses foreground application information to recognise games and adjust activity modes. It can inspect local installation records, launcher libraries, game folders, artwork and file metadata. You can add folders, select supported configuration files to read, or record frame rates in compatible games. Pulse uses these details for local suggestions and session summaries.</li>
-<li><strong>Storage and updates.</strong> Scans can show file names, paths, sizes, installed software and version information. You control scheduled storage scans in Automation.</li>
+<li><strong>Storage and updates.</strong> Pulse checks drive space, file names, paths, sizes, dates and local game records. It uses file extensions to group files. Detailed storage results stay in memory until you quit. Pulse saves scan summaries in Automation, where you can choose whether to schedule scans. Software checks can show installed apps and version information.</li>
+<li><strong>Drive selection and cleanup in 1.16.1.</strong> You can scan one drive or all local fixed drives. Pulse saves your weekly drive choice locally. It asks for confirmation before moving an eligible download to the Windows Recycle Bin. Scheduled scans never move files.</li>
+<li><strong>Background apps in 1.16.1.</strong> When you start a review, Pulse checks app names, executable paths, process IDs, CPU use and memory use in your Windows session. The results stay in memory while you view the page. If you confirm a close request, Pulse asks the selected app to close its window. Save your work first.</li>
+<li><strong>Desktop widget in 1.16.1.</strong> The optional widget displays local readings on your desktop. Pulse saves the widget position, layout and pin preference on this PC.</li>
 <li><strong>Your choices.</strong> Pulse stores preferences, notes, saved fixes, game goals and any reports you create. Avoid putting passwords or private information into notes. Windows notifications can display alerts and game titles.</li>
 </ul>
 <h2>When Pulse connects to other services</h2>
