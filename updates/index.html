@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Pulse desktop updates · Quiet Signal</title>
+<style>
+:root{color-scheme:dark;--text:#f7f9fd;--muted:#becada;--line:#303b4b;--bg:#0d111a;--accent:#ff9776}
+@media(prefers-color-scheme:light){:root{color-scheme:light;--text:#151d2c;--muted:#46566e;--line:#d7dfeb;--bg:#f8f9fc;--accent:#a73610}}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--muted);font:1.06rem/1.6 "Segoe UI",system-ui,sans-serif;margin:0 auto;padding:clamp(1.3rem,5vw,4rem);max-width:51rem}
+header,footer{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:1.4rem;font-weight:600;color:var(--text)}
+h1,h2,strong{color:var(--text)}
+h1{font-size:clamp(2.35rem,7vw,3.7rem);letter-spacing:-.04em;line-height:1.08;margin:2.6rem 0 1rem}
+h2{font-size:1.28rem;line-height:1.35;margin:1.7rem 0 .4rem}
+p{margin:.6rem 0 1rem}
+a{color:var(--accent);text-underline-offset:.16em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+.download{display:inline-flex;align-items:center;gap:.8rem;background:#ff926e;color:#151d2c;padding:.75rem 1.2rem;border-radius:.65rem;font-weight:650;text-decoration:none;margin:.35rem 0}
+.download:hover{background:#ffa787}
+details,small,footer{font-size:.94rem}
+summary{cursor:pointer;color:var(--text);width:fit-content}
+details{margin:1rem 0 2rem}
+code{overflow-wrap:anywhere}
+section,footer{border-top:1px solid var(--line)}
+footer{margin-top:2rem;padding-top:1.2rem;justify-content:space-between}
+</style>
+</head>
+<body>
+<header><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 17v7m7-13v19m7-25v30m7-23v16m7-11v6" transform="skewX(-13) translate(5)" stroke="#f66a3e" stroke-width="5" stroke-linecap="round"/></svg>Quiet Signal <span aria-hidden="true">·</span> Pulse desktop updates</header>
+<main>
+<h1>Pulse 1.16.2</h1>
+<p>You can now check for and install signed Pulse updates from Quiet Signal without a GitHub account. Your update mode, settings and monitoring history stay on this PC.</p>
+<h2>Using Pulse 1.16.1 or earlier?</h2>
+<p>Quit Pulse from the Windows system tray. Run the installer below and choose <strong>Update Pulse</strong>. Your settings and history stay on this PC. You only need this step once.</p>
+<a class="download" href="Pulse-Setup-1.16.2.exe" download>Download Pulse 1.16.2 <span aria-hidden="true">↓</span></a>
+<p><small>Windows x64 · EXE installer · Windows may show an unknown publisher warning because the installer has no Windows code signature.</small></p>
+<details><summary>Verify the installer</summary>
+<p>In PowerShell, open your download folder and run <code>Get-FileHash .\Pulse-Setup-1.16.2.exe</code>. The SHA-256 value should match this one.</p>
+<code>76CAD4518BBD4A7B95679F766DF3306C38099C95D8E30E78B6A7AF18922D3DCC</code></details>
+<section>
+<h2>Already on 1.16.2 or later?</h2>
+<p>Choose <strong>Updates → Pulse → Check for updates</strong>. When a newer version appears, select <strong>Update and restart</strong>. Pulse verifies the publisher’s signature and checks the download before replacing the app.</p>
+<p>For <a href="https://apps.microsoft.com/detail/9n0z7px3nkn4">Pulse PC Monitor from the Microsoft Store</a>, use Microsoft Store downloads instead.</p>
+</section>
+<footer><span>Quiet Signal</span><a href="../support.html">Get help with Pulse</a></footer>
+</main>
+</body>
+</html>
